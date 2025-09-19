@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Inventari de Llibres - Control d'Entrades/Sortides</title>
+  <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Inventari de Llibres</h1>
+      <p class="lead">Controla les entrades i sortides dels llibres prestats als alumnes</p>
+    </div>
+  </header>
+  <div class="container">
+    <div class="grid">
+      <div class="card">
+        <div class="controls no-print">
+          <button onclick="imprimir()">Imprimir</button>
+        </div>
+        <table id="llistaLlibres">
+          <thead>
+            <tr>
+              <th>Títol</th>
+              <th>Autor</th>
+              <th>Alumne</th>
+              <th>Estat</th>
+              <th class="no-print">Accions</th>
+            </tr>
+          </thead>
+          <tbody>
+          </tbody>
+        </table>
+      </div>
+      <div class="card no-print">
+        <form id="formulari" class="fieldset">
+          <label for="titol">Títol</label>
+          <input type="text" id="titol" required>
+
+          <label for="autor">Autor</label>
+          <input type="text" id="autor">
+
+          <label for="alumne">Alumne</label>
+          <input type="text" id="alumne">
+
+          <label for="estat">Estat</label>
+          <select id="estat">
+            <option value="disponible">Disponible</option>
+            <option value="prestat">Prestat</option>
+          </select>
+
+          <button type="submit" class="success">Afegir llibre</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <p>INVENTARI LLIBRES EN CATALÀ</p>
+  </footer>
+  <script src="index.js"></script>
+</body>
+</html>
