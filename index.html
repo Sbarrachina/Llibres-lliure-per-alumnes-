@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Inventari de Llibres - Control d'Entrades/Sortides</title>
   <link rel="stylesheet" href="Styles.css">
+ 
 </head>
 <body>
   <header>
@@ -22,6 +23,7 @@
         <table id="llistaLlibres">
           <thead>
             <tr>
+              <th>Portada</th>
               <th>Títol</th>
               <th>Autor</th>
               <th>Alumne</th>
@@ -35,6 +37,9 @@
       </div>
       <div class="card no-print">
         <form id="formulari" class="fieldset">
+          <label for="portada">URL de la portada</label>
+          <input type="url" id="portada" placeholder="https://exemple.com/imatge.jpg">
+
           <label for="titol">Títol</label>
           <input type="text" id="titol" required>
 
